@@ -15,8 +15,8 @@ It generates the community files every good open-source repo should have:
 ## Usage
 
 ```bash
-git clone https://github.com/zhaotan005-dotcom/oss-starter.git
-cd oss-starter
+git clone https://github.com/zhaotan005-dotcom/oss-starter-.git
+cd oss-starter-
 pip install .
 
 oss-starter my-project -a "Your Name" -d "What my project does" -o ../my-project
